@@ -1,0 +1,11 @@
+# Cython build artifacts 
+src/*.so 
+src/*.pyd 
+src/*.c 
+src/*.html 
+build/ 
+# Generated outputs 
+output/ 
+# Python cache 
+__pycache__/ 
+*.pyc 
